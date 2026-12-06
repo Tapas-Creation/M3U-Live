@@ -14,7 +14,7 @@ RAW_URL_2 = "https://raw.githubusercontent.com/shidul100/Iptv/refs/heads/main/pl
 RAW_URL_3 = "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/refs/heads/main/IPTV-Playlist.m3u"
 
 # নতুন ফাইলটি Supabase-এ পাঠাতে চাইলে True করুন, না চাইলে False রাখুন
-UPLOAD_NEW_TO_SUPABASE = False
+UPLOAD_NEW_TO_SUPABASE = True
 
 # যে ক্যাটাগরি ও তার চ্যানেলগুলো বাদ দিতে চান (কেস-ইনসেন্সিটিভ ম্যাচ হবে)
 EXCLUDED_CATEGORIES = {"ব্যাকআপ", "ব্যাকআপ ক্যাটাগরি", "backup"}
