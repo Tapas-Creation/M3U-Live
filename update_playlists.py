@@ -5,7 +5,7 @@ import os
 from datetime import datetime
 
 # ১. আপনার প্রথম গিটহাবের ফাইলের Raw Link
-RAW_URL_1 = "https://raw.githubusercontent.com/Tapas-Creation/M3U-Live/refs/heads/main/Auto%20Update/Images/Delete/Delete.m3u"
+RAW_URL_1 = "https://raw.githubusercontent.com/Tapas-Creation/Test/refs/heads/main/playlists/playlist.m3u"
 
 # ২. আপনার দ্বিতীয় গিটহাবের ফাইলের Raw Link
 RAW_URL_2 = "https://raw.githubusercontent.com/shidul100/Iptv/refs/heads/main/playlist.m3u"
