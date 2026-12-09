@@ -3,7 +3,7 @@ name: Sync Playlists Every 2 Hours
 on:
   schedule:
     # প্রতি ২ ঘণ্টা পর পর অটোমেটিক রান হবে
-    - cron: '0 */2 * * *' 
+    - cron: '0 */8 * * *' 
   workflow_dispatch: # গিটহাব থেকে ম্যানুয়ালি রান করার জন্য
 
 jobs:
