@@ -3,7 +3,7 @@
 #EXTENC: UTF-8
 
 # Playlist Name: IPTV-NETWORK - Playlist One
-# Last Update: 12:25 AM 09-12-2026
+# Last Update: 01:53 PM 09-12-2026
 # Website: https://tapas-iptv.github.io/IPTV-Network.com/
 # Facebook Page: www.facebook.com/iptvnetworkbd
 
@@ -17,19 +17,19 @@ https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
 https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
 #EXTINF:-1 tvg-name="Paramount Network" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Hollywood",Paramount Network
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
-#EXTINF:-1 tvg-name="PBS Kids by TAPAS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",PBS Kids by TAPAS
+#EXTINF:-1 tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",PBS Kids
 https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
-#EXTINF:-1 tvg-name="Toon Goggles by TAPAS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Toon Goggles by TAPAS
+#EXTINF:-1 tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Toon Goggles
 https://d1eg24xrsfr6kv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/tg/tg/tg.m3u8
-#EXTINF:-1 tvg-name="Jungle Book by TAPAS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Jungle Book by TAPAS
+#EXTINF:-1 tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Jungle Book
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-#EXTINF:-1 tvg-name="PBS Kids by TAPAS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",PBS Kids by TAPAS
+#EXTINF:-1 tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",PBS Kids
 https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
-#EXTINF:-1 tvg-name="Rongeen TV by TAPAS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Rongeen TV by TAPAS
+#EXTINF:-1 tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Rongeen TV
 https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="ZB Cartoon by TAPAS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",ZB Cartoon by TAPAS
+#EXTINF:-1 tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",ZB Cartoon
 https://server.zillarbarta.com/zbcatun/video.m3u8
-#EXTINF:-1 tvg-name="Zoo Moo by TAPAS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Zoo Moo by TAPAS
+#EXTINF:-1 tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Zoo Moo
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Bangladesh Betar by TAPAS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📻 FM Radio",Bangladesh Betar by TAPAS
 http://as3.digitalsynapsebd.com:8263/;stream.mp3
@@ -45,7 +45,7 @@ http://ample-zeno-20.radiojar.com/aqs8z2kn944tv
 https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 #EXTINF:-1 tvg-name="Enterr 10 Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Enterr 10 Bangla
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
-#EXTINF:-1 tvg-name="ZB Cartun TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",ZB Cartun TV
+#EXTINF:-1 tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",ZB Cartun
 https://server.zillarbarta.com/zbcatun/video.m3u8
 #EXTINF:-1 tvg-name="Ekushey TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Ekushey TV
 http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
@@ -127,8 +127,6 @@ https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playli
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts
 #EXTINF:-1 tvg-name="Hindi Movies 3" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",Hindi Movies 3
 https://vods2.aynaott.com/hindimovies/index.m3u8
-#EXTINF:-1 tvg-name="Boishakhi" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Boishakhi
-https://iptvlive.ahmed-bd-org.workers.dev/boishakhi-tv-1/index.m3u8
 #EXTINF:-1 tvg-name="Star Sports 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🏆 All Sports",Star Sports 2
 https://tvsen7.aynaott.com/ssport2hd/index.m3u8
 #EXTINF:-1 tvg-name="9X Music" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",9X Music
@@ -146,7 +144,7 @@ https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
 #EXTINF:-1 tvg-name="30A Music" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",30A Music
 https://30a-tv.com/music.m3u8
 #EXTINF:-1 tvg-name="Cricket Gold" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🏆 All Sports",Cricket Gold
-https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
+https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
 #EXTINF:-1 tvg-name="MTRSPT" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🏆 All Sports",MTRSPT
 https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
 #EXTINF:-1 tvg-name="Star Maa Movies HD (720p)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",Star Maa Movies HD (720p)
@@ -265,3 +263,11 @@ http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8?token=scn
 https://drive.google.com/uc?export=download&id=1V6LNrewnS4WeSF9n52EpPSeeUlKtoJJB
 #EXTINF:-1 tvg-name="Colors Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Colors Bangla
 https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8
+#EXTINF:-1 tvg-name="Jalsha Bangla BD" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Jalsha Bangla BD
+https://dish.porosh.com.bd/hls/jalshabangla.m3u8
+#EXTINF:-1 tvg-name="Jalsha Movies" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Jalsha Movies
+https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="T Sports HD" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🏆 All Sports",T Sports HD
+https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8
+#EXTINF:-1 tvg-name="Boishakhi TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Boishakhi TV
+https://tvsen6.aynaott.com/cvnhkyoetRtWZM57/index.m3u8
