@@ -1,4 +1,4 @@
-name: Sync Playlists Every 2 Hours
+name: Sync Playlists Every 8 Hours
 
 on:
   schedule:
