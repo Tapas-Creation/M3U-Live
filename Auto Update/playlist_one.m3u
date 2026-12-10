@@ -3,7 +3,7 @@
 #EXTENC: UTF-8
 
 # Playlist Name: IPTV-NETWORK - Playlist One
-# Last Update: 03:37 PM 09-12-2026
+# Last Update: 01:08 PM 10-12-2026
 # Website: https://tapas-iptv.github.io/IPTV-Network.com/
 # Facebook Page: www.facebook.com/iptvnetworkbd
 
@@ -17,18 +17,14 @@ https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
 https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
 #EXTINF:-1 tvg-name="Paramount Network" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Hollywood",Paramount Network
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
-#EXTINF:-1 tvg-name="PBS Kids" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",PBS Kids
-https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
 #EXTINF:-1 tvg-name="Toon Goggles" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Toon Goggles
 https://d1eg24xrsfr6kv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/tg/tg/tg.m3u8
 #EXTINF:-1 tvg-name="Jungle Book" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Jungle Book
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-#EXTINF:-1 tvg-name="PBS Kids" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",PBS Kids
-https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
 #EXTINF:-1 tvg-name="Rongeen TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Rongeen TV
 https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="ZB Cartoon" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",ZB Cartoon
-https://server.zillarbarta.com/zbcatun/video.m3u8
+https://server.zillarbarta.com/zbmusic/index.m3u8
 #EXTINF:-1 tvg-name="Zoo Moo" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Zoo Moo
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Bangladesh Betar by TAPAS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📻 FM Radio",Bangladesh Betar by TAPAS
@@ -46,7 +42,7 @@ https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 #EXTINF:-1 tvg-name="Enterr 10 Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Enterr 10 Bangla
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 #EXTINF:-1 tvg-name="ZB Cartun" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",ZB Cartun
-https://server.zillarbarta.com/zbcatun/video.m3u8
+https://server.zillarbarta.com/zbmusic/index.m3u8
 #EXTINF:-1 tvg-name="Ekushey TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Ekushey TV
 http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
 #EXTINF:-1 tvg-name="Zee Bangla HD (Ads Only)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👑 Admin",Zee Bangla HD (Ads Only)
@@ -110,9 +106,9 @@ https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8
 #EXTINF:-1 tvg-name="Mohona TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Mohona TV
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/397.ts
 #EXTINF:-1 tvg-name="Channel 9 HD" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Channel 9 HD
-http://premiumtvs.space/live/YqXTywueEV/damp2purchase/434.ts
+https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8
 #EXTINF:-1 tvg-name="SRK TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",SRK TV
-https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
+https://srktv.net/srktvhls/cdnlive_srktv.m3u8
 #EXTINF:-1 tvg-name="Drama 24" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Drama 24
 https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="ENT | Dangal TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",ENT | Dangal TV
@@ -126,7 +122,7 @@ http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts
 #EXTINF:-1 tvg-name="Hindi Movies 3" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",Hindi Movies 3
 https://vods2.aynaott.com/hindimovies/index.m3u8
 #EXTINF:-1 tvg-name="Star Sports 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🏆 All Sports",Star Sports 2
-https://tvsen7.aynaott.com/ssport2hd/index.m3u8
+https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts
 #EXTINF:-1 tvg-name="9X Music" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",9X Music
 https://wiselp.wiseplayout.com/9XM/master.m3u8
 #EXTINF:-1 tvg-name="Balle Balle" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",Balle Balle
@@ -156,7 +152,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_
 #EXTINF:-1 tvg-name="B4U Bhojpuri" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",B4U Bhojpuri
 https://mumt05.tangotv.in/87NeALx2B4UBHOJPURI/index.m3u8
 #EXTINF:-1 tvg-name="B4U Bhojpuri Plus" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",B4U Bhojpuri Plus
-https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8
+https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
 #EXTINF:-1 tvg-name="B4U Movies" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",B4U Movies
 https://cdn.pishow.tv/ott/live/419/master.m3u8
 #EXTINF:-1 tvg-name="Baiscope TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",Baiscope TV
@@ -218,7 +214,7 @@ http://45.167.1.136:8000/play/a06d
 #EXTINF:-1 tvg-name="ESPN 7" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🏆 All Sports",ESPN 7
 http://205.235.6.29:8000/play/a0zv/index.m3u8
 #EXTINF:-1 tvg-name="Euro Sport 1 Romania" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🏆 All Sports",Euro Sport 1 Romania
-http://89.44.231.73:7000/eurosport
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #EXTINF:-1 tvg-name="Euro Sport 2 Czechia" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🏆 All Sports",Euro Sport 2 Czechia
 http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="Euro Sport 2 Hungary" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🏆 All Sports",Euro Sport 2 Hungary
@@ -256,7 +252,7 @@ http://190.108.91.206:9050/play/a035/index.m3u8
 #EXTINF:-1 tvg-name="HBO Sur 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",HBO Sur 2
 http://45.188.229.33:8000/play/a12r/index.m3u8
 #EXTINF:-1 tvg-name="Colors Bangla Cinema" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",Colors Bangla Cinema
-http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8?token=scn
+https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 #EXTINF:-1 tvg-name="My favorite song." tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👑 Admin",My favorite song.
 https://drive.google.com/uc?export=download&id=1V6LNrewnS4WeSF9n52EpPSeeUlKtoJJB
 #EXTINF:-1 tvg-name="Colors Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Colors Bangla
@@ -273,3 +269,5 @@ https://tvsen6.aynaott.com/cvnhkyoetRtWZM57/index.m3u8
 https://tvsen5.aynaott.com/xftyxmxymnmyumytu/index.m3u8
 #EXTINF:-1 tvg-name="ATN News" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📰 News",ATN News
 https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8
+#EXTINF:-1 tvg-name="PBS Kids" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",PBS Kids
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
