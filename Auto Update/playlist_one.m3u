@@ -3,7 +3,7 @@
 #EXTENC: UTF-8
 
 # Playlist Name: IPTV-NETWORK - Playlist One
-# Last Update: 01:08 PM 10-12-2026
+# Last Update: 09:56 AM 11-12-2026
 # Website: https://tapas-iptv.github.io/IPTV-Network.com/
 # Facebook Page: www.facebook.com/iptvnetworkbd
 
@@ -56,11 +56,11 @@ http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
 #EXTINF:-1 tvg-name="Enter10 Bangla HD" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Enter10 Bangla HD
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_240p/chunks.m3u8
 #EXTINF:-1 tvg-name="R Plus Gold" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",R Plus Gold
-https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8
+https://cdn.pishow.tv/ott/live/1231/master.m3u8
 #EXTINF:-1 tvg-name="IN | Bangla Jago TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",IN | Bangla Jago TV
 http://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
 #EXTINF:-1 tvg-name="IN | R Plus News" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📰 News",IN | R Plus News
-https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
+https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
 #EXTINF:-1 tvg-name="IN | TV9 Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",IN | TV9 Bangla
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-name="ENT | Dangal TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",ENT | Dangal TV
@@ -78,7 +78,7 @@ https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/ind
 #EXTINF:-1 tvg-name="NEWS | NDTV English" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📰 News",NEWS | NDTV English
 https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678-b/ndtv24x7/master.m3u8
 #EXTINF:-1 tvg-name="NEWS | NDTV Hindi" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📰 News",NEWS | NDTV Hindi
-https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679-b/ndtvindia/master.m3u8
+https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
 #EXTINF:-1 tvg-name="NEWS | News Nation" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📰 News",NEWS | News Nation
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8
 #EXTINF:-1 tvg-name="NEWS | News24" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📰 News",NEWS | News24
